@@ -1,0 +1,19 @@
+# Environments
+.env
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Database
+logs.db
+
+# OS generated files
+.DS_Store
